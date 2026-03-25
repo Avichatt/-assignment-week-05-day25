@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environments
+venv/
+env/
+.env
+
+# Datasets and generated output
+*.csv
+employee_data.csv
+sample_dataset.csv
+assignment.txt
+
+# IDE config files
+.idea/
+.vscode/
+.vs/
+
+# macOS
+.DS_Store
+
+# Temporary scripts
+read_docx.py
+read_docx_lib.py
+convert_docx.py
